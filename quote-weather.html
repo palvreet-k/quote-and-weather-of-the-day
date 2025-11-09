@@ -1,0 +1,32 @@
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="cityselection">
+        <h1>Display Weather and Quote of the Day</h1>
+
+        <input label="city" id="city" placeholder="Enter city name">
+        <input type="button" id="submitBtn" value="Go" onclick="fetchWeatherAndQuote()"></input>
+    </div>
+    <div id="result">
+        <div id="weatherSection">
+            <h2>Weather Information</h2>
+            <p> City: <span id="weatherCity"></span></p>
+            <p> Description: <span id="weatherDescription"></span></p>
+            <p> Temperature: <span id="weatherTemperature"></span> </p>
+            <p> Humidity: <span id="weatherHumidity"></span> </p>
+            <img id="weatherIcon" src="" alt="Weather icon" width="64" />
+        </div>
+        <div id="quoteSection">
+            <h2>Quote of the Day</h2>
+            <!-- <p><span id="quoteText"></span></p> 
+                 <p>- <span id="quoteAuthor"></span></p>  For paid API -->
+            <img id="quoteImage" src="" alt="Quote of the Day">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,2 @@
+In this assignment I am displaying weather information for the input city from weatherstack API
+I also tried to combine it with fetching arandom quote from zenquotes API, but it requires a Paid subscription or proxy setup for fetching the api into a html file, so I left the code commented out in the script and instead used another direct url from zenquotes to get a random quotes image on page load 
